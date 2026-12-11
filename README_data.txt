@@ -3,7 +3,6 @@ Data archive for: Delnava, H., Kerstens, K., Kuosmanen, T. and Shen, Z. (2026),
 "Semi-parametric Estimation of Convex and Nonconvex By-Production Technologies"
 
 Data file: chinese_cities_2011_2019.xlsx
-Data provided by: Songkai Wang (songkai0915@163.com)
 
 --------------------------------------------------------------------------------
 
