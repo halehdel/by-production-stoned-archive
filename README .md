@@ -15,7 +15,7 @@ The paper estimates by-production (BP) technologies with convex (CNLS / Residual
 | `code/predictive-power/` | Out-of-sample predictive power (RMSE) of the convex and nonconvex estimators |
 | `code/Li_test_2009/` | Python implementation of the Li, Maasoumi and Racine (2009) test for equality of distributions |
 | `code/box-plot.py` | Python script for the box plots of efficiency scores |
-| `code/4_gams_features.pdf` | Documentation of the GAMS features used |
+
 
 Each folder has its own README with details where available.
 
