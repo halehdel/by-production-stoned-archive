@@ -10,6 +10,7 @@ Author  : Haleh Delnava
 Input   : Data_BP.xlsx (sheet Index); results are written to sheet CNLS_BP.
           Change the path E:\Data\ to your own folder.
 Solver  : GAMS 24.4.6; default QCP solver is CPLEX.
+Note: We activate const4 under deterministic case.
 $offText
 
 Sets
@@ -40,12 +41,14 @@ Equations
        SE
        Const1(i)
        Const2(i,h)
-       Const3(i) ;
+       Const3(i) 
+     * Const4(i) ;
 
 SE           ..  z=e=Sum(i,E(i)*E(i));
 Const1(i)    .. E(i)=E=(sum(Y,Data(i,Y)))-(Mid(i));
 Const2(i,h)  ..   Alpha(i)+Sum(X,Data(i,X)*W(i,X))=L=alpha(h)+Sum(X,Data(i,X)*W(h,X));
 Const3(i)    ..   Mid(i)=E=Alpha(i)+Sum(X,W(i,X)*Data(i,X));
+Const4(i)     .. E(i)=L=0;
 
 Model CNLS/ ALL/ ;
 SOLVE CNLS using QCP Minimizing z;
